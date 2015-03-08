@@ -1,7 +1,3 @@
-For licence details see LICENCE.md
-
-## About
-
 _**Moss** - to relax or chill, the act of chilling_
 
 `Moss` is a so called micro framework, providing basic tools that can be used to build simple and slightly bigger web pages or APIs.
