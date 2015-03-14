@@ -86,27 +86,32 @@ Will request `/foo/bar` route with arguments:
 The `::files()->get($key)` method grants access to `FilesBag`, which represents a little bit modified `$_FILES` superglobal.
 Structure has been modified as follows:
 
+```php
     // <input type="file" name="foo[bar][yada]"/>
     $tmp_name = $_FILES['foo']['tmp_name']['bar']['yada'];
     $tmp_name = $Request->files()->get('foo.bar.yada.tmp_name'); // as $tmp_name = $_files['foo']['bar']['yada']['tmp_name'];
+```
 
 To upload file (to move uploaded file) from above field, just call:
 
+```php
     $Request->files()->uploaded('foo.bar.yada')->move('./some/directory/', 'newFileName');
+```
+
 
 The `::uploaded()` method returns instance of `UploadedFile` which simplifies file upload.
 
 ## Cookies and session
 
-By default, framework uses its own session wrapper that - for compliance with `$_SESSION` and `$_COOKIE` superglobals - implemnent ArrayAccess interface.
+By default, framework uses its own session wrapper that - for compliance with `$_SESSION` and `$_COOKIE` superglobals - implement ArrayAccess interface.
 If those are not passed in `::__constructor` - `Request` will use native superglobals.
 
+```php
     $request->session()->get($key, $default = null);
     $request->session()->set($key, $value);
     $request->cookie()->get($key, $default = null);
     $request->cookie()->set($key, $value);
-
-Both session and cookie are available also as public properties `::session->get(..)`, `::cookie->get(..)`
+```
 
 ## Additional methods
 

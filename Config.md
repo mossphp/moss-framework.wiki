@@ -232,7 +232,3 @@ When mode is set to `dev`, aside from `import` also `import_dev` section will be
 ```
 
 Mode can be set via constructor or by calling `::mode($mode)` method.
-
-## View
-
-`Config` instance is available in `View` under `config` variable.

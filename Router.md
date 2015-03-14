@@ -142,11 +142,4 @@ To generate URL
 ```
 
 This will will return URL - if corresponding route exists, otherwise exception will be thrown
-
-## View
-
-In view use `url` function for generating urls
-
-```php
-    <?php echo url('routeName', array('foo' => 'foo')) ?>
 ```

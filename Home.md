@@ -4,7 +4,7 @@ So what's the difference between other micro-frameworks?
 
 `Moss` isn't some kind of cropped full stack framework, that was cut down to fit into _micro_ segment.
 
-`Moss` was developed as a solution with small footprint, that is easy to extend and with as little dependencies as possible - and still simple to use.
+`Moss` is developed as a solution with small footprint, that is easy to extend and with as little dependencies as possible - and still simple to use.
 
 `Moss` also wants to be _fashionable_ and follows trends: `dependency injection`, `event dispatching`, `request-response objects`, `clean code`.
  Not because its fancy to be _trendy_, but because it makes sense and code benefits from them. 
