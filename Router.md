@@ -1,7 +1,7 @@
 # Router
 
 Routers responsibility is to translate incoming requests into controller calls with incoming query arguments.
- And the other way - from route name and arguments creates URL.
+ And the other way - to create URL from route name and arguments.
 
 ## Declaring route
 
@@ -20,13 +20,23 @@ This value `id` will be available just like it would be a query argument
 
 ### Declaring route in configuration
 
+In configuration routes can be created in the same way as above, but also as array:
+
+```php
+    'routeName' => [
+        'pattern' => '/{foo:\d}/({bar})',
+        'controller' => 'controller'
+    ]
+```
+
+To learn more about defining routes in configuration go to [[Config|Config]]
 
 
 ### Controller
 
 Each of such defined controller will receive `App` instance as first and only argument.
 Actions do not receive any predefined arguments.
-More about [[Controllers|Controller.md]]
+More about [[Controllers|Controller]]
 
 Controller can be defined in different ways.
 As closure:
@@ -39,8 +49,13 @@ Or as something callable:
 
 ```php
     function someController() { ... }
+    
     $route = new \Moss\Http\Router\Route('/', 'someController'); // function name
+```
 
+And as class with methods:
+
+```php
     class SomeController {
         static public function someAction() { ... }
         public function otherAction() { ... }
@@ -142,4 +157,3 @@ To generate URL
 ```
 
 This will will return URL - if corresponding route exists, otherwise exception will be thrown
-```

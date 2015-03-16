@@ -45,7 +45,7 @@ Component retrieval is performed by calling `get()` method:
     $Foo = $component->get($container);
 ```
 
-**Component class is used to handle component creation from textual definitions - see [[Config|Config.md]]**
+**Component class is used to handle component creation from textual definitions - see [[Config|Config]]**
 
 ## Register component, closure, value or instance
 

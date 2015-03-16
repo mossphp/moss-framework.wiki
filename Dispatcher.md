@@ -8,7 +8,7 @@ If so - all listeners (either class or closure) are notified about event.
 
 Anything callable can be an event listener.
 Mostly its just a closure, but can be a class or anything else that fits into `callable`.
-All registered listeners will be injected with instance of [[Container|Container.md]], `$subject` and `$message`.
+All registered listeners will be injected with instance of [[Container|Container]], `$subject` and `$message`.
 The `subject` is an object, usually the one firing event (eg. exception), while `message` is a text associated with event (eg. exception message).
 
 ```php
@@ -25,7 +25,7 @@ Method and arguments are optional.
     $listener = new \Moss\Dispatcher\Listener('component', 'method', $arguments);
 ```
 
-Arguments are defined just like in [[Container|Container.md]] component's definitions, with two additional predefined components - `subject` and `message` same as injected to listeners.
+Arguments are defined just like in [[Container|Container]] component's definitions, with two additional predefined components - `subject` and `message` same as injected to listeners.
 
 To react to event call `get` method on defined listener.
 
@@ -33,7 +33,7 @@ To react to event call `get` method on defined listener.
     $result = $listener->get($container, $subject, $message);
 ```
 
-**Listener class is used to handle listeners coming from textual definitions - see [[Config|Config.md]]**
+**Listener class is used to handle listeners coming from textual definitions - see [[Config|Config]]**
 
 ## Register listener to event
 

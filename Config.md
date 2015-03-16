@@ -73,8 +73,8 @@ In configuration array, this section looks like this:
 
 ## Container
 
-Component definitions can be found in [[Container|Container.md]] section.
-For detailed description of constructor and method arguments go to [[Container|Container.md]] chapter.
+Component definitions can be found in [[Container|Container]] section.
+For detailed description of constructor and method arguments go to [[Container|Container]] chapter.
 
 Full definition, `calls` section is optional and contains method names with arrays of arguments that will be called after instance is created.
   `shared` informs if instance is shared or not.
@@ -108,7 +108,7 @@ Second is a component defined as callable.
 ## Dispatcher & event listeners
 
 The `dispatcher` section, holds list of all internal frameworks events.
-For detailed description of method and method arguments go to [[Dispatcher|Dispatcher.md]] chapter.
+For detailed description of method and method arguments go to [[Dispatcher|Dispatcher]] chapter.
 
 Each event can have many listeners, first one is textual representation and second is a callable:
 
@@ -145,7 +145,7 @@ As listener supports form of aspect oriented programming, each event is internal
 ## Route definitions
 
 All routes are defined in `router` section. Its an array, where keys are route names, and their values contain route properties.
-For detailed description of route definitions go to [[Router|Router.md]] chapter.
+For detailed description of route definitions go to [[Router|Router]] chapter.
 
 The simples route definition looks like this:
 
@@ -176,21 +176,21 @@ The simples route definition looks like this:
 Full route definition with sample values
 
 ```php
-    $arr = array(
-        'router' => array(
-            'routeName' => array(
+    $arr = [
+        'router' => [
+            'routeName' => [
                 'pattern' => '/{foo:\w}/({bar:\d})/',
                 'controller' => '\Moss\Sample\SampleController::index',
-                'arguments' => array(
+                'arguments' => [
                     'locale' => 'en',
                     'format' => 'json'
-                ),
+                ],
                 'host' => null,
                 'schema' => null,
                 'methods' => []
-            )
-        )
-    );
+            ]
+        ]
+    ];
 ```
 
 ## Import
