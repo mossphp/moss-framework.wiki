@@ -44,9 +44,8 @@ Config also implements array access:
 
 There are three properties determining error reporting:
 
-  * `framework.error.display` - if set to `true` will display errors - sets `ini_set('display_errors', true)`;
-  * `framework.error.level` - reported error level sets `error_reporting()` to corresponding level, default `-1`;
-  * `framework.error.detail` - if set to `false` will output only error message, if `true` - exception handler with verbose display will be used
+  * `framework.error.level` - sets `error_reporting()` to corresponding level, default `-1`;
+  * `framework.error.detail` - if set to `false` will output only error message, if `true` - exception handler with verbose display (uses formatted var_dump) will be used
 
 Configuration of frameworks session wrapper is stored in `framework.session` property:
 
@@ -59,7 +58,6 @@ In configuration array, this section looks like this:
     $arr = [
         'framework' => [
             'error' => [
-                'display' => true,
                 'level' => -1,
                 'detail' => true
             ],
